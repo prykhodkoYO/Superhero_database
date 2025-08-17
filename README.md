@@ -45,3 +45,11 @@ docker-compose up --build
 Data is automatically saved and will persist between restarts. The database uses Docker volumes, so superheroes won't disappear when you restart the application.
 
 Images are stored in the `api/uploads` folder and are also persistent.
+
+## Assumptions
+
+- For simplicity, images are stored in a local `uploads/` folder instead of a cloud storage (e.g., AWS S3).  
+- The first uploaded image in the `images` array is considered the "main" one and is displayed in the superhero list.  
+- Pagination is fixed to 5 superheroes per page, users cannot change the limit.  
+- Authentication/authorization is not implemented since it was not required by the task.  
+- Unit tests cover only the core business logic, not the entire project.  
